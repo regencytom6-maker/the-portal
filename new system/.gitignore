@@ -1,0 +1,91 @@
+# Django
+*.log
+*.pot
+*.pyc
+__pycache__/
+local_settings.py
+db.sqlite3
+media/
+staticfiles/
+
+# Virtual Environment
+pharma_env/
+.venv/
+venv/
+env/
+new_env/
+*_env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backup folders
+script_backup_*/
+
+# Development and Testing Files
+# These files are no longer needed as their functionality has been integrated into the core codebase
+# If you need to create temporary test or debug scripts, please use the following naming patterns
+# so they will be excluded from Git
+test_*.py
+debug_*.py
+temp_*.py
+
+# Important workflow files that should be included in Git
+# The following files are part of the core workflow system and must be included
+workflow/
+bmr/
+products/
+raw_materials/
+templates/
+static/
+setup_workflow_for_deployment.py
+WORKFLOW_SYSTEM.md
+SCRIPT_CLEANUP.md
+
+# Development Scripts
+*.bat
+*.ps1
+activate_env.*
+start_server.*
+restart_*.*
+run_repair.*
+
+# Development Documentation
+*_IMPLEMENTATION.md
+*_SUMMARY.md
+*_GUIDE.md
+*_INSTRUCTIONS.md
+*_ANALYSIS.md
+*_DOCUMENTATION.md
+*_RESOLVED.md
+*_FIXED.md
+*_GUARANTEE.md
+TESTING_GUIDE.md
+DEPLOYMENT_SUMMARY.md
+WORKFLOW_*.md
+DASHBOARD_*.md
+BULK_*.md
+ENHANCED_*.md
+ROLE_*.md
+REPORTS_*.md
+MACHINES_*.md
+PACKAGING_*.md
+MIGRATION_*.md
+VISUAL_DIAGRAMS.md
+
+# Development Artifacts
+template_debug.log
+chart_debugger.html
+rendered_template.html
+ERD_Diagram.html
+batch_analysis*.txt
+
+# Backup folders
+backups/
+
+# OS
+.DS_Store
+Thumbs.db
